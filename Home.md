@@ -2,7 +2,8 @@ Welcome to the dotfiles wiki!
 
 Right now this page will contain various notes about steps needed once the dotfiles have been placed in their correct directory. 
 
-This page is mostly a "post install" page
+# Basic Installation Instructions
+- Install ZSH
 
 # Troubleshooting Issues
 - Vim doesn't recognize `+` register
