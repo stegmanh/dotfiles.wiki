@@ -5,6 +5,11 @@ Right now this page will contain various notes about steps needed once the dotfi
 # Basic Installation Instructions
 - Install ZSH
 - Install [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
+- Install [neovim] (https://github.com/neovim/neovim/wiki/Installing-Neovim)
+
+# Code References
+#### xStow
+`xstow -target [home_dir] [package]`
 
 # Troubleshooting Issues
 - Vim doesn't recognize `+` register
