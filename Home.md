@@ -4,6 +4,7 @@ Right now this page will contain various notes about steps needed once the dotfi
 
 # Basic Installation Instructions
 - Install ZSH
+- Install [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 
 # Troubleshooting Issues
 - Vim doesn't recognize `+` register
